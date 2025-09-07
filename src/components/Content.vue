@@ -29,8 +29,7 @@
 								<p class="card-text">{{ event.title }}</p>
 								<div class="d-flex justify-content-between align-items-center">
 									<div class="btn-group">
-										<ButtonComponent class="btn btn-sm btn-outline-secondary" :id="event.id" name="Book"
-											@click="showModal = true" />
+										<router-link class="btn btn-sm btn-outline-secondary" to="/event/detail">Book</router-link>
 									</div>
 									<small class="text-muted">9 mins</small>
 								</div>

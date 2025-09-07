@@ -13,6 +13,7 @@ import Dashboard from './components/Dashboard.vue';
 import { createRouter, createWebHistory } from 'vue-router'
 import 'bootstrap/dist/css/bootstrap.min.css'
 import 'bootstrap/dist/js/bootstrap.bundle.min.js'
+import EventDetail from './components/EventDetail.vue'
 
 const router = createRouter({
     history:createWebHistory(),
@@ -23,6 +24,7 @@ const router = createRouter({
         {path: '/todos', component: Todo},
         {path: '/login', component: Login},
         {path: '/dashboard', component: Dashboard, requireAuth: true},
+        {path: '/event/detail', component: EventDetail, requireAuth: true},
          {path: '/logout', component: Dashboard, requireAuth: true},
     ]
 });
